@@ -1,0 +1,14 @@
+D:\.net\Activies\Activies\obj\Debug\net10.0\Activies.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\Activies\Activies\obj\Debug\net10.0\Activies.AssemblyInfoInputs.cache
+D:\.net\Activies\Activies\obj\Debug\net10.0\Activies.AssemblyInfo.cs
+D:\.net\Activies\Activies\obj\Debug\net10.0\Activies.csproj.CoreCompileInputs.cache
+D:\.net\Activies\Activies\bin\Debug\net10.0\Activies.exe
+D:\.net\Activies\Activies\bin\Debug\net10.0\Activies.deps.json
+D:\.net\Activies\Activies\bin\Debug\net10.0\Activies.runtimeconfig.json
+D:\.net\Activies\Activies\bin\Debug\net10.0\Activies.dll
+D:\.net\Activies\Activies\bin\Debug\net10.0\Activies.pdb
+D:\.net\Activies\Activies\obj\Debug\net10.0\Activies.dll
+D:\.net\Activies\Activies\obj\Debug\net10.0\refint\Activies.dll
+D:\.net\Activies\Activies\obj\Debug\net10.0\Activies.pdb
+D:\.net\Activies\Activies\obj\Debug\net10.0\Activies.genruntimeconfig.cache
+D:\.net\Activies\Activies\obj\Debug\net10.0\ref\Activies.dll

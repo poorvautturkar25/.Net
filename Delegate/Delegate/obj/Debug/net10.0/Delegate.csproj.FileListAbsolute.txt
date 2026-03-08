@@ -1,0 +1,14 @@
+D:\.net\Delegate\Delegate\bin\Debug\net10.0\Delegate.exe
+D:\.net\Delegate\Delegate\bin\Debug\net10.0\Delegate.deps.json
+D:\.net\Delegate\Delegate\bin\Debug\net10.0\Delegate.runtimeconfig.json
+D:\.net\Delegate\Delegate\bin\Debug\net10.0\Delegate.dll
+D:\.net\Delegate\Delegate\bin\Debug\net10.0\Delegate.pdb
+D:\.net\Delegate\Delegate\obj\Debug\net10.0\Delegate.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\Delegate\Delegate\obj\Debug\net10.0\Delegate.AssemblyInfoInputs.cache
+D:\.net\Delegate\Delegate\obj\Debug\net10.0\Delegate.AssemblyInfo.cs
+D:\.net\Delegate\Delegate\obj\Debug\net10.0\Delegate.csproj.CoreCompileInputs.cache
+D:\.net\Delegate\Delegate\obj\Debug\net10.0\Delegate.dll
+D:\.net\Delegate\Delegate\obj\Debug\net10.0\refint\Delegate.dll
+D:\.net\Delegate\Delegate\obj\Debug\net10.0\Delegate.pdb
+D:\.net\Delegate\Delegate\obj\Debug\net10.0\Delegate.genruntimeconfig.cache
+D:\.net\Delegate\Delegate\obj\Debug\net10.0\ref\Delegate.dll

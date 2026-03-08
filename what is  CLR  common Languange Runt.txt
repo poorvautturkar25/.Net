@@ -1,0 +1,6 @@
+what is  CLR ? common Languange Runtime
+JST
+IL
+
+c # source code    
+---------------->

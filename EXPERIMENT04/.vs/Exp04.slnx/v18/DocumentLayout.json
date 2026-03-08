@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Downloads\\EXPERIMENT04\\EXPERIMENT04\\Exp04\\Exp04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA6473FC-EC35-6A75-3121-6D61C10940C2}|SortingUsingLambda\\SortingUsingLambda.csproj|c:\\users\\hp\\downloads\\experiment04\\experiment04\\exp04\\exp04\\sortingusinglambda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA6473FC-EC35-6A75-3121-6D61C10940C2}|SortingUsingLambda\\SortingUsingLambda.csproj|solutionrelative:sortingusinglambda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0F8B357-4614-B50C-87B0-A2913E6E8C5A}|CalculatorUsingDelegates\\CalculatorUsingDelegates.csproj|c:\\users\\hp\\downloads\\experiment04\\experiment04\\exp04\\exp04\\calculatorusingdelegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0F8B357-4614-B50C-87B0-A2913E6E8C5A}|CalculatorUsingDelegates\\CalculatorUsingDelegates.csproj|solutionrelative:calculatorusingdelegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51B248BD-2440-F22C-4F0C-56428B88BF5E}|MulticastDelegate\\MulticastDelegate.csproj|c:\\users\\hp\\downloads\\experiment04\\experiment04\\exp04\\exp04\\multicastdelegate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51B248BD-2440-F22C-4F0C-56428B88BF5E}|MulticastDelegate\\MulticastDelegate.csproj|solutionrelative:multicastdelegate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72676DAB-C135-8CBD-20EA-26877D2BCDC8}|replacemethodwithLambdaExpression\\replacemethodwithLambdaExpression.csproj|c:\\users\\hp\\downloads\\experiment04\\experiment04\\exp04\\exp04\\replacemethodwithlambdaexpression\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72676DAB-C135-8CBD-20EA-26877D2BCDC8}|replacemethodwithLambdaExpression\\replacemethodwithLambdaExpression.csproj|solutionrelative:replacemethodwithlambdaexpression\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\EXPERIMENT04\\EXPERIMENT04\\Exp04\\Exp04\\SortingUsingLambda\\Program.cs",
+              "RelativeDocumentMoniker": "SortingUsingLambda\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\EXPERIMENT04\\EXPERIMENT04\\Exp04\\Exp04\\SortingUsingLambda\\Program.cs",
+              "RelativeToolTip": "SortingUsingLambda\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:52:58.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\EXPERIMENT04\\EXPERIMENT04\\Exp04\\Exp04\\replacemethodwithLambdaExpression\\Program.cs",
+              "RelativeDocumentMoniker": "replacemethodwithLambdaExpression\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\EXPERIMENT04\\EXPERIMENT04\\Exp04\\Exp04\\replacemethodwithLambdaExpression\\Program.cs",
+              "RelativeToolTip": "replacemethodwithLambdaExpression\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:49:57.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\EXPERIMENT04\\EXPERIMENT04\\Exp04\\Exp04\\MulticastDelegate\\Program.cs",
+              "RelativeDocumentMoniker": "MulticastDelegate\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\EXPERIMENT04\\EXPERIMENT04\\Exp04\\Exp04\\MulticastDelegate\\Program.cs",
+              "RelativeToolTip": "MulticastDelegate\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:48:37.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\EXPERIMENT04\\EXPERIMENT04\\Exp04\\Exp04\\CalculatorUsingDelegates\\Program.cs",
+              "RelativeDocumentMoniker": "CalculatorUsingDelegates\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\EXPERIMENT04\\EXPERIMENT04\\Exp04\\Exp04\\CalculatorUsingDelegates\\Program.cs",
+              "RelativeToolTip": "CalculatorUsingDelegates\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:43:54.085Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

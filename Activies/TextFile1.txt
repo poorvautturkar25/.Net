@@ -1,0 +1,456 @@
+
+/*  2. How to deploy code in .net applications?
+--> Deployment means:
+    -- Converting your .NET application into an installable / runnable form so it can be used on another computer without Visual Studio.
+    -- Deploying code in .NET applications involves two main steps:
+       1.publishing the application to create a deployable package, and then
+       2.distributing that package to a target environment like a server, cloud service, or local machine. 
+*/
+
+/* 3. Exception handling
+--> Exception handling is a mechanism used to handle runtime errors so that the program does not crash abruptly.
+    It helps maintain normal program flow even when an error occurs.
+    
+    What is an Exception?
+    An exception is a runtime error, such as:
+    -- Dividing a number by zero
+    -- Invalid user input
+    -- File not found
+    -- Null reference
+    
+    Exception Handling Keywords in C#
+    1. try -- Code that may cause an error
+    2. catch -- Handles the exception
+    3. finally -- Executes always (optional)
+    4. throw -- Manually throws exception
+    
+    Example 1: Divide by Zero Exception
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        try
+        {
+            int a = 10;
+            int b = 0;
+            int result = a / b;
+            Console.WriteLine(result);
+        }
+        catch (DivideByZeroException)
+        {
+            Console.WriteLine("Cannot divide by zero");
+        }
+        finally
+        {
+            Console.WriteLine("Execution completed");
+        }
+    }
+}
+    
+  Output:
+Cannot divide by zero
+Execution completed
+
+ Common Built-in Exceptions in C#
+  1.DivideByZeroException	-- Division by zero
+  2.NullReferenceException	-- Object not initialized
+  3.FormatException	 --- Wrong input format
+  4.IndexOutOfRangeException	-- Invalid index
+  5.FileNotFoundException	-- File missing
+
+Exception handling in C# is a mechanism to handle runtime errors 
+using try, catch, finally, and throw keywords to prevent abnormal program termination.
+
+ */
+
+
+/* 4. class to class , and method communication
+--> Class-to-class communication means:
+One class uses variables or methods of another class to perform a task.
+This happens through:
+Objects
+Method calls
+Parameters
+Inheritance
+Interfaces
+Static members
+
+1. Object-to-Object
+--> One class creates an object of another class and calls its method.
+    Example
+class Calculator
+{
+    public int Add(int a, int b)
+    {
+        return a + b;
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Calculator calc = new Calculator(); // object creation
+        int result = calc.Add(10, 20);       // method call
+        Console.WriteLine(result);
+    }
+}
+
+Method-to-Method Communication (Same Class)
+?? Concept
+
+One method calls another method inside the same class.
+
+Example : 
+class Sample
+{
+    void Display()
+    {
+        Console.WriteLine("Hello");
+    }
+
+    void Show()
+    {
+        Display(); // method calling method
+    }
+}
+
+ Passing Object as Parameter (Professional Way)
+?? Concept
+
+One class receives another class object as a parameter.
+
+? Example
+class Student
+{
+    public string Name = "Rahul";
+}
+
+class Printer
+{
+    public void Print(Student s)
+    {
+        Console.WriteLine(s.Name);
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Student st = new Student();
+        Printer p = new Printer();
+        p.Print(st);
+    }
+}
+
+Used in: Large projects, clean architecture
+
+3?? Passing Object as Parameter (Professional Way)
+?? Concept
+
+One class receives another class object as a parameter.
+
+? Example
+class Student
+{
+    public string Name = "Rahul";
+}
+
+class Printer
+{
+    public void Print(Student s)
+    {
+        Console.WriteLine(s.Name);
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Student st = new Student();
+        Printer p = new Printer();
+        p.Print(st);
+    }
+}
+
+
+?? Used in: Large projects, clean architecture
+
+?? 4?? Static Method Communication (Without Object)
+?? Concept
+
+Call method using class name, no object required.
+
+? Example
+class MathUtils
+{
+    public static int Square(int x)
+    {
+        return x * x;
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        int result = MathUtils.Square(5);
+        Console.WriteLine(result);
+    }
+}
+
+
+?? Use when: Logic is common & reusable
+
+?? 5?? Inheritance-Based Communication
+?? Concept
+
+Child class accesses parent class methods.
+
+? Example
+class Animal
+{
+    public void Eat()
+    {
+        Console.WriteLine("Eating...");
+    }
+}
+
+class Dog : Animal
+{
+    public void Bark()
+    {
+        Eat(); // parent method
+        Console.WriteLine("Barking...");
+    }
+}
+
+
+?? Used in: OOP design
+
+?? 6?? Interface-Based Communication (Best Practice)
+?? Concept
+
+Class communicates using contract, not implementation.
+
+? Example
+interface IMessage
+{
+    void Send();
+}
+
+class Email : IMessage
+{
+    public void Send()
+    {
+        Console.WriteLine("Email sent");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        IMessage msg = new Email();
+        msg.Send();
+    }
+}
+
+
+?? Used in: Enterprise & real-time apps
+
+?? 7?? Class Communication in WinForms (Real Example)
+class Calculator
+{
+    public int Add(int a, int b)
+    {
+        return a + b;
+    }
+}
+
+// WinForms button click
+private void btnAdd_Click(object sender, EventArgs e)
+{
+    Calculator calc = new Calculator();
+    int result = calc.Add(5, 10);
+    lblResult.Text = result.ToString();
+}
+
+Class-to-class communication in C# is achieved by
+creating objects, calling methods, passing objects as parameters, 
+using static members, inheritance, or interfaces to share functionality between classes.
+*/
+
+/* . Communication between class and object
+ -- > What is Class and Object?
+      Class ? Blueprint / template
+      Object ? Real-world instance of a class
+      Communication between class and object means:
+      Accessing class members (methods/variables) using an object.
+      
+      Communication between class and object in C# is achieved by creating an object of a class and accessing its methods and variables using that object.
+      Basic Rule of Communication :
+        - ClassName objectName = new ClassName();
+        - objectName.MethodName();
+        - objectName.VariableName;
+
+   Exp 1 : Object Calling Class Method
+class Calculator
+{
+    public void Add()
+    {
+        int a = 10;
+        int b = 20;
+        Console.WriteLine(a + b);
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Calculator calc = new Calculator(); // object creation
+        calc.Add();                          // communication
+    }
+}
+Example 2: Object Passing Data to Class
+Example 3: Object Accessing Class Variables
+Example 4: Class Communicating with Object (Constructor)
+Example 5: Object Returning Value to Class
+Example 6: Static Member Communication (Without Object)
+
+ */
+
+/* 6. resuability
+--> Reusability means:
+    Writing code once and using it multiple times without rewriting it.
+    It is a core principle of Object-Oriented Programming (OOP).
+
+    Why Reusability is Important?
+Reduces duplicate code
+Makes application easy to maintain
+Improves code quality
+Saves development time
+Useful in real-world projects
+
+Ways to Achieve Reusability in C#:
+-- 1?? Reusability Using Class & Object
+Concept:
+Create a class once and reuse it by creating multiple objects.
+
+2?? Reusability Using Methods
+ Concept:
+Write a method once and call it many times.
+
+3?? Reusability Using Inheritance
+?? Concept:
+Child class reuses properties and methods of parent class.
+
+4?? Reusability Using Interfaces (Best Practice)
+?? Concept:
+Different classes reuse the same method structure.
+
+*/
+
+/* 7.in built packages, how to write and use 
+ --> What are Packages in C#?
+
+In C#, packages are called Namespaces.
+
+?? A namespace is a collection of:
+Classes
+Interfaces
+Methods
+Structures
+Used to organize code and avoid name conflicts.
+
+Build in Functions :
+System	Basic classes (Console, Math, String)
+System.Collections	Lists, ArrayList
+System.Collections.Generic	List<T>, Dictionary<T>
+System.IO	File handling
+System.Data	Database
+System.Windows.Forms	WinForms apps
+System.Linq	Data querying
+*/
+
+/* 8. how to work DDL 
+--> DDL (Data Definition Language) is used to define and modify database structure, not the data.
+
+?? DDL commands work on tables, databases, columns, constraints.
+
+In C#, DDL is not written directly in C# syntax.
+Instead, C# sends SQL DDL commands to the database using ADO.NET.
+
+?? Flow:
+
+C# Application
+   ?
+SQL DDL Command (string)
+   ?
+ADO.NET (SqlCommand)
+   ?
+Database (MySQL / SQL Server)
+
+using System.Data.SqlClient;
+
+class Program
+{
+    static void Main()
+    {
+        string connectionString =
+            "Data Source=.;Initial Catalog=CollegeDB;Integrated Security=True";
+
+        SqlConnection con = new SqlConnection(connectionString);
+
+        string query = @"CREATE TABLE Student (
+                            Id INT PRIMARY KEY,
+                            Name VARCHAR(50),
+                            Age INT
+                         )";
+
+        SqlCommand cmd = new SqlCommand(query, con);
+
+        con.Open();
+        cmd.ExecuteNonQuery();   // used for DDL
+        con.Close();
+
+        Console.WriteLine("Table Created Successfully");
+    }
+}
+
+CREATE	Create database / table
+ALTER	Modify table structure
+DROP	Delete table / database
+TRUNCATE	Remove all rows (structure stays)
+
+*/
+
+/* 9. c# + ado.net connectivity
+--> What is ADO.NET?
+
+ADO.NET (ActiveX Data Objects .NET) is a data access technology used in C# to connect and work with databases such as:
+
+SQL Server
+
+MySQL
+
+Oracle
+
+?? It acts as a bridge between C# application and database.
+
+Component	Purpose
+SqlConnection	Connects to database
+SqlCommand	Executes SQL query
+SqlDataReader	Reads data (forward-only)
+SqlDataAdapter	Transfers data
+DataSet	Stores data in memory
+
+
+ADO.NET connectivity in C# is used to connect and interact with databases using components like SqlConnection, SqlCommand, and SqlDataReader to perform database operations.
+*/
+
