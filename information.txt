@@ -1,0 +1,7 @@
+mvc : Model view(UI) Controller (brain of mvc)
+- used for code organisation.
+- handles data and 
+
+public class student{
+    public id 
+}

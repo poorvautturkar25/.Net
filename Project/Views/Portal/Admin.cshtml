@@ -1,0 +1,41 @@
+@model List<CampusLostFound.Models.Claim>
+
+<h2 class="mt-4">Admin: Manage Claims</h2>
+<hr />
+
+<table class="table table-striped mt-3">
+    <thead class="table-dark">
+        <tr>
+            <th>User</th>
+            <th>Item</th>
+            <th>Proof</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var c in Model)
+        {
+            <tr>
+                <td>@c.User?.Name</td>
+                <td>@c.Item?.Name</td>
+                <td>@c.Proof</td>
+                <td><span class="badge @(c.Status=="Pending"?"bg-warning text-dark":"bg-success")">@c.Status</span></td>
+                <td>
+                    @if(c.Status == "Pending")
+                    {
+                        <form asp-action="ApproveClaim" method="post" style="display:inline">
+                            <input type="hidden" name="claimId" value="@c.Id" />
+                            <button class="btn btn-sm btn-success">Approve</button>
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (Model.Count == 0)
+{
+    <p class="text-center mt-5 text-muted">No pending claims.</p>
+}

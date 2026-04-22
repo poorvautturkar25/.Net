@@ -1,0 +1,27 @@
+@model CampusLostFound.Models.Item
+
+<div class="row justify-content-center mt-4">
+    <div class="col-md-6 card p-4">
+        <h3>Report @ViewBag.Type Item</h3>
+        <form asp-action="Create" method="post">
+            <input type="hidden" name="Type" value="@ViewBag.Type" />
+            <div class="mb-3">
+                <label>Item Name</label>
+                <input name="Name" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label>Category</label>
+                <input name="Category" class="form-control" placeholder="Electronics, Personal, etc." />
+            </div>
+            <div class="mb-3">
+                <label>Location</label>
+                <input name="Location" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label>Description</label>
+                <textarea name="Description" class="form-control" rows="3"></textarea>
+            </div>
+            <button class="btn @(ViewBag.Type=="Lost"?"btn-danger":"btn-success") w-100">Submit Report</button>
+        </form>
+    </div>
+</div>
